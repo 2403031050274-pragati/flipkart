@@ -1,0 +1,732 @@
+/* ================= BASIC ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f6;
+    color: #212121;
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+    background-color: #2874f0;
+    color: white;
+
+    display: flex;
+    align-items: center;
+
+    padding: 12px 7%;
+
+    gap: 25px;
+}
+
+
+.logo {
+    width: 130px;
+}
+
+.logo h2 {
+    font-size: 25px;
+    font-style: italic;
+}
+
+.logo span {
+    font-size: 11px;
+    color: #ffe500;
+}
+
+
+/* ================= SEARCH ================= */
+
+.search-box {
+    display: flex;
+
+    background-color: white;
+
+    height: 42px;
+
+    flex: 1;
+
+    max-width: 600px;
+}
+
+.search-box input {
+    width: 100%;
+
+    border: none;
+
+    outline: none;
+
+    padding: 10px 15px;
+
+    font-size: 14px;
+}
+
+.search-box button {
+    width: 50px;
+
+    border: none;
+
+    background-color: white;
+
+    cursor: pointer;
+
+    font-size: 18px;
+}
+
+
+/* ================= LOGIN ================= */
+
+.login-btn {
+    background-color: white;
+
+    color: #2874f0;
+
+    border: none;
+
+    padding: 10px 35px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* ================= CART ================= */
+
+.cart {
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+#cartCount {
+    background-color: #ff6161;
+
+    padding: 3px 8px;
+
+    border-radius: 50%;
+}
+
+
+/* ================= CATEGORIES ================= */
+
+.categories {
+    background-color: white;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 45px;
+
+    padding: 15px;
+
+    box-shadow: 0 2px 5px #ccc;
+}
+
+.categories button {
+    border: none;
+
+    background-color: white;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: bold;
+}
+
+.categories button:hover {
+    color: #2874f0;
+}
+
+.categories span {
+    display: block;
+
+    margin-top: 5px;
+}
+
+
+/* ================= BANNER ================= */
+
+.banner {
+    width: 90%;
+
+    height: 270px;
+
+    margin: 20px auto;
+
+    border-radius: 8px;
+
+    background: linear-gradient(
+        110deg,
+        #2874f0,
+        #7b4dff
+    );
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    padding-left: 8%;
+}
+
+.banner h1 {
+    font-size: 45px;
+
+    margin: 8px 0;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+.banner .small-text {
+    font-weight: bold;
+
+    color: #ffe500;
+}
+
+.banner button {
+    margin-top: 20px;
+
+    padding: 12px 30px;
+
+    background-color: #ff9f00;
+
+    color: white;
+
+    border: none;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+/* ================= QUICK DEALS ================= */
+
+.quick-deals {
+    width: 90%;
+
+    margin: 20px auto;
+
+    background-color: white;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    padding: 20px;
+
+    text-align: center;
+}
+
+.quick-deals span {
+    font-size: 28px;
+}
+
+.quick-deals h3 {
+    margin: 8px 0;
+}
+
+.quick-deals p {
+    color: #777;
+}
+
+
+/* ================= PRODUCTS ================= */
+
+.products-section {
+    width: 90%;
+
+    margin: 20px auto;
+
+    background-color: white;
+
+    padding: 25px;
+}
+
+
+/* ================= SECTION HEADING ================= */
+
+.section-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.section-heading select {
+    padding: 10px;
+
+    border: 1px solid #ddd;
+}
+
+
+/* ================= PRODUCT GRID ================= */
+
+.products {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 18px;
+}
+
+
+/* ================= PRODUCT CARD ================= */
+
+.product {
+    position: relative;
+
+    border: 1px solid #ddd;
+
+    padding: 15px;
+
+    text-align: center;
+
+    transition: 0.3s;
+
+    background-color: white;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 5px 15px #ccc;
+}
+
+
+/* ================= PRODUCT IMAGE ================= */
+
+.product img {
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: cover;
+}
+
+
+/* ================= PRODUCT TEXT ================= */
+
+.product h3 {
+    margin: 12px 0 7px;
+}
+
+.rating {
+    color: #f5a623;
+
+    font-size: 14px;
+}
+
+.price {
+    font-size: 19px;
+
+    font-weight: bold;
+
+    margin: 8px;
+}
+
+.discount {
+    color: #388e3c;
+
+    font-size: 14px;
+}
+
+
+/* ================= ADD TO CART ================= */
+
+.product button {
+    width: 100%;
+
+    margin-top: 12px;
+
+    padding: 10px;
+
+    background-color: #2874f0;
+
+    color: white;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+.product button:hover {
+    background-color: #1558c0;
+}
+
+
+/* ================= WISHLIST ================= */
+
+.wishlist {
+    position: absolute;
+
+    right: 12px;
+
+    top: 10px;
+
+    background-color: white;
+
+    width: 32px;
+
+    height: 32px;
+
+    border-radius: 50%;
+
+    box-shadow: 0 2px 5px #ccc;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    cursor: pointer;
+
+    font-size: 20px;
+
+    z-index: 2;
+}
+
+.wishlist.active {
+    color: red;
+}
+
+
+/* ================= NEWSLETTER ================= */
+
+.newsletter {
+    width: 90%;
+
+    margin: 20px auto;
+
+    background-color: #2874f0;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px;
+}
+
+.newsletter h2 {
+    font-size: 30px;
+}
+
+.newsletter p {
+    margin: 10px 0 20px;
+}
+
+.newsletter input {
+    width: 300px;
+
+    padding: 12px;
+
+    border: none;
+
+    outline: none;
+}
+
+.newsletter button {
+    padding: 12px 25px;
+
+    border: none;
+
+    background-color: #ff9f00;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background-color: #172337;
+
+    color: white;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    padding: 40px 10%;
+
+    gap: 30px;
+}
+
+footer h3 {
+    color: #aaa;
+
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+
+/* ================= MODAL ================= */
+
+.modal {
+    display: none;
+
+    position: fixed;
+
+    z-index: 10;
+
+    left: 0;
+
+    top: 0;
+
+    width: 100%;
+
+    height: 100%;
+
+    background-color: rgba(0, 0, 0, 0.6);
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+/* ================= MODAL CONTENT ================= */
+
+.modal-content {
+    background-color: white;
+
+    width: 450px;
+
+    max-height: 80vh;
+
+    overflow-y: auto;
+
+    padding: 30px;
+
+    border-radius: 8px;
+
+    position: relative;
+}
+
+
+/* ================= CLOSE BUTTON ================= */
+
+.close {
+    position: absolute;
+
+    right: 20px;
+
+    top: 10px;
+
+    font-size: 30px;
+
+    cursor: pointer;
+}
+
+
+/* ================= LOGIN ================= */
+
+.login-box {
+    text-align: center;
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+
+    padding: 12px;
+
+    margin: 8px 0;
+
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #2874f0;
+
+    color: white;
+
+    border: none;
+
+    margin: 10px 0;
+
+    cursor: pointer;
+}
+
+
+/* ================= CART ITEM ================= */
+
+.cart-item {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border-bottom: 1px solid #ddd;
+
+    padding: 15px 0;
+
+    gap: 10px;
+}
+
+
+/* ================= QUANTITY ================= */
+
+.quantity button {
+    padding: 5px 10px;
+
+    margin: 0 5px;
+
+    cursor: pointer;
+}
+
+
+/* ================= CART TOTAL ================= */
+
+.cart-total {
+    margin-top: 20px;
+
+    text-align: right;
+}
+
+.cart-total button {
+    background-color: #ff9f00;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    margin-top: 15px;
+
+    cursor: pointer;
+}
+
+
+/* ================= EMPTY CART ================= */
+
+.empty-cart {
+    text-align: center;
+
+    padding: 30px;
+
+    color: #777;
+}
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1100px) {
+
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .categories {
+        gap: 25px;
+
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    header {
+        flex-wrap: wrap;
+
+        padding: 15px;
+    }
+
+    .search-box {
+        order: 3;
+
+        flex-basis: 100%;
+    }
+
+    .categories {
+        gap: 15px;
+    }
+
+    .banner {
+        height: 220px;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+
+    .quick-deals {
+        flex-wrap: wrap;
+
+        gap: 20px;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .newsletter input {
+        width: 100%;
+
+        margin-bottom: 10px;
+    }
+
+    .newsletter button {
+        width: 100%;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 450px) {
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-content {
+        width: 90%;
+    }
+
+}

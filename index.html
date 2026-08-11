@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flipkart Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <div class="logo">
+            <h2>Flipkart</h2>
+            <span>Explore Plus ✨</span>
+        </div>
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for products, brands and more"
+                onkeyup="searchProducts()"
+            >
+
+            <button onclick="searchProducts()">🔍</button>
+
+        </div>
+
+        <button class="login-btn" onclick="openLogin()">
+            Login
+        </button>
+
+        <div class="cart" onclick="openCart()">
+
+            🛒 Cart
+
+            <span id="cartCount">0</span>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <nav class="categories">
+
+        <button onclick="filterProducts('all')">
+            🏠
+            <span>All</span>
+        </button>
+
+        <button onclick="filterProducts('men')">
+            👨
+            <span>Men</span>
+        </button>
+
+        <button onclick="filterProducts('women')">
+            👩
+            <span>Women</span>
+        </button>
+
+        <button onclick="filterProducts('electronics')">
+            💻
+            <span>Electronics</span>
+        </button>
+
+        <button onclick="filterProducts('shoes')">
+            👟
+            <span>Shoes</span>
+        </button>
+
+        <button onclick="filterProducts('home')">
+            🏠
+            <span>Home</span>
+        </button>
+
+        <button onclick="filterProducts('beauty')">
+            💄
+            <span>Beauty</span>
+        </button>
+
+    </nav>
+
+
+    <!-- ================= BANNER ================= -->
+
+    <section class="banner">
+
+        <div>
+
+            <p class="small-text">
+                BIG SAVING DAYS
+            </p>
+
+            <h1>
+                Up to 80% OFF
+            </h1>
+
+            <p>
+                Fashion • Electronics • Home • Beauty
+            </p>
+
+            <button onclick="filterProducts('all')">
+                Shop Now
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= QUICK DEALS ================= -->
+
+    <section class="quick-deals">
+
+        <div>
+
+            <span>🚚</span>
+
+            <h3>
+                Fast Delivery
+            </h3>
+
+            <p>
+                Quick delivery
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <span>💰</span>
+
+            <h3>
+                Best Prices
+            </h3>
+
+            <p>
+                Great discounts
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <span>🔒</span>
+
+            <h3>
+                Secure Payment
+            </h3>
+
+            <p>
+                100% safe
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <span>↩️</span>
+
+            <h3>
+                Easy Returns
+            </h3>
+
+            <p>
+                Simple returns
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PRODUCTS ================= -->
+
+    <section class="products-section">
+
+        <div class="section-heading">
+
+            <h2>
+                Best Deals
+            </h2>
+
+            <select
+                id="sortProducts"
+                onchange="sortProducts()"
+            >
+
+                <option value="default">
+                    Sort By
+                </option>
+
+                <option value="low">
+                    Price: Low to High
+                </option>
+
+                <option value="high">
+                    Price: High to Low
+                </option>
+
+                <option value="rating">
+                    Rating
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div
+            class="products"
+            id="productList"
+        >
+
+
+            <!-- ================= MEN SHIRT ================= -->
+
+            <div
+                class="product"
+                data-category="men"
+                data-name="men shirt casual shirt"
+                data-price="699"
+                data-rating="4.5"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?auto=format&fit=crop&w=500&q=80"
+                    alt="Men Shirt"
+                >
+
+                <h3>
+                    Men's Casual Shirt
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.5
+                </div>
+
+                <p class="price">
+                    ₹699
+                </p>
+
+                <p class="discount">
+                    40% off
+                </p>
+
+                <button
+                    onclick="addToCart('Men Casual Shirt',699)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- ================= MEN JEANS ================= -->
+
+            <div
+                class="product"
+                data-category="men"
+                data-name="men jeans blue jeans"
+                data-price="999"
+                data-rating="4.3"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=500&q=80"
+                    alt="Men Jeans"
+                >
+
+                <h3>
+                    Men's Blue Jeans
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.3
+                </div>
+
+                <p class="price">
+                    ₹999
+                </p>
+
+                <p class="discount">
+                    35% off
+                </p>
+
+                <button
+                    onclick="addToCart('Men Blue Jeans',999)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- ================= WOMEN DRESS ================= -->
+
+            <div
+                class="product"
+                data-category="women"
+                data-name="women dress"
+                data-price="1299"
+                data-rating="4.7"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=500&q=80"
+                    alt="Women Dress"
+                >
+
+                <h3>
+                    Women's Dress
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.7
+                </div>
+
+                <p class="price">
+                    ₹1,299
+                </p>
+
+                <p class="discount">
+                    45% off
+                </p>
+
+                <button
+                    onclick="addToCart('Women Dress',1299)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- ================= WOMEN KURTI ================= -->
+
+            <div
+                class="product"
+                data-category="women"
+                data-name="women kurti"
+                data-price="799"
+                data-rating="4.6"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=500&q=80"
+                    alt="Women Kurti"
+                >
+
+                <h3>
+                    Women's Kurti
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.6
+                </div>
+
+                <p class="price">
+                    ₹799
+                </p>
+
+                <p class="discount">
+                    50% off
+                </p>
+
+                <button
+                    onclick="addToCart('Women Kurti',799)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- ================= SMARTPHONE ================= -->
+
+            <div
+                class="product"
+                data-category="electronics"
+                data-name="smartphone mobile phone"
+                data-price="14999"
+                data-rating="4.4"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=500&q=80"
+                    alt="Smartphone"
+                >
+
+                <h3>
+                    Smartphone
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.4
+                </div>
+
+                <p class="price">
+                    ₹14,999
+                </p>
+
+                <p class="discount">
+                    20% off
+                </p>
+
+                <button
+                    onclick="addToCart('Smartphone',14999)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- ================= LAPTOP ================= -->
+
+            <div
+                class="product"
+                data-category="electronics"
+                data-name="laptop computer"
+                data-price="49999"
+                data-rating="4.6"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=500&q=80"
+                    alt="Laptop"
+                >
+
+                <h3>
+                    Laptop
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.6
+                </div>
+
+                <p class="price">
+                    ₹49,999
+                </p>
+
+                <p class="discount">
+                    15% off
+                </p>
+
+                <button
+                    onclick="addToCart('Laptop',49999)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- ================= SPORTS SHOES ================= -->
+
+            <div
+                class="product"
+                data-category="shoes"
+                data-name="sports shoes"
+                data-price="1499"
+                data-rating="4.5"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=500&q=80"
+                    alt="Sports Shoes"
+                >
+
+                <h3>
+                    Sports Shoes
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.5
+                </div>
+
+                <p class="price">
+                    ₹1,499
+                </p>
+
+                <p class="discount">
+                    35% off
+                </p>
+
+                <button
+                    onclick="addToCart('Sports Shoes',1499)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- ================= WOMEN SHOES ================= -->
+
+            <div
+                class="product"
+                data-category="shoes"
+                data-name="women shoes sandals"
+                data-price="1199"
+                data-rating="4.2"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=500&q=80"
+                    alt="Women Shoes"
+                >
+
+                <h3>
+                    Women's Shoes
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.2
+                </div>
+
+                <p class="price">
+                    ₹1,199
+                </p>
+
+                <p class="discount">
+                    30% off
+                </p>
+
+                <button
+                    onclick="addToCart('Women Shoes',1199)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- ================= CHAIR ================= -->
+
+            <div
+                class="product"
+                data-category="home"
+                data-name="chair furniture"
+                data-price="3499"
+                data-rating="4.1"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=500&q=80"
+                    alt="Chair"
+                >
+
+                <h3>
+                    Modern Chair
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.1
+                </div>
+
+                <p class="price">
+                    ₹3,499
+                </p>
+
+                <p class="discount">
+                    25% off
+                </p>
+
+                <button
+                    onclick="addToCart('Modern Chair',3499)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- ================= BEAUTY ================= -->
+
+            <div
+                class="product"
+                data-category="beauty"
+                data-name="beauty cosmetics makeup"
+                data-price="599"
+                data-rating="4.4"
+            >
+
+                <div
+                    class="wishlist"
+                    onclick="addWishlist(this)"
+                >
+                    ♡
+                </div>
+
+                <img
+                    src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=500&q=80"
+                    alt="Beauty Products"
+                >
+
+                <h3>
+                    Beauty Products
+                </h3>
+
+                <div class="rating">
+                    ⭐ 4.4
+                </div>
+
+                <p class="price">
+                    ₹599
+                </p>
+
+                <p class="discount">
+                    30% off
+                </p>
+
+                <button
+                    onclick="addToCart('Beauty Products',599)"
+                >
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= NEWSLETTER ================= -->
+
+    <section class="newsletter">
+
+        <h2>
+            Get The Best Deals
+        </h2>
+
+        <p>
+            Subscribe to receive offers and discounts
+        </p>
+
+        <div>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+            >
+
+            <button onclick="subscribe()">
+                Subscribe
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div>
+
+            <h3>
+                About
+            </h3>
+
+            <p>
+                Contact Us
+            </p>
+
+            <p>
+                About Us
+            </p>
+
+            <p>
+                Careers
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Help
+            </h3>
+
+            <p>
+                Payments
+            </p>
+
+            <p>
+                Shipping
+            </p>
+
+            <p>
+                Returns
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Policy
+            </h3>
+
+            <p>
+                Privacy
+            </p>
+
+            <p>
+                Terms
+            </p>
+
+            <p>
+                Security
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Follow Us
+            </h3>
+
+            <p>
+                Instagram
+            </p>
+
+            <p>
+                Facebook
+            </p>
+
+            <p>
+                Twitter
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= CART MODAL ================= -->
+
+    <div
+        class="modal"
+        id="cartModal"
+    >
+
+        <div class="modal-content">
+
+            <span
+                class="close"
+                onclick="closeCart()"
+            >
+                ×
+            </span>
+
+            <h2>
+                🛒 My Cart
+            </h2>
+
+            <div id="cartItems"></div>
+
+            <div class="cart-total">
+
+                <h3>
+                    Total: ₹
+                    <span id="cartTotal">
+                        0
+                    </span>
+                </h3>
+
+                <button onclick="checkout()">
+                    Place Order
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= LOGIN MODAL ================= -->
+
+    <div
+        class="modal"
+        id="loginModal"
+    >
+
+        <div class="modal-content login-box">
+
+            <span
+                class="close"
+                onclick="closeLogin()"
+            >
+                ×
+            </span>
+
+            <h2>
+                Login
+            </h2>
+
+            <input
+                type="text"
+                id="mobile"
+                placeholder="Enter Mobile Number"
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter Password"
+            >
+
+            <button onclick="login()">
+                Login
+            </button>
+
+            <p>
+                New to Flipkart? Create an account
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
